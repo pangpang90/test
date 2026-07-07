@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026학년도 OO초등학교 학부모 교육설명회</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Noto Sans KR -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background-color: #f8fafc;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #0f766e 0%, #115e59 100%);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #0d9488 0%, #0f766e 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        /* Ticket decoration */
+        .ticket-clip-left, .ticket-clip-right {
+            position: relative;
+        }
+        .ticket-clip-left::before {
+            content: '';
+            position: absolute;
+            left: -12px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 24px;
+            height: 24px;
+            background-color: #f1f5f9;
+            border-radius: 50%;
+            z-index: 10;
+        }
+        .ticket-clip-right::before {
+            content: '';
+            position: absolute;
+            right: -12px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 24px;
+            height: 24px;
+            background-color: #f1f5f9;
+            border-radius: 50%;
+            z-index: 10;
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased selection:bg-teal-500 selection:text-white">
+
+    <!-- Top Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-100">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <!-- School Logo Icon -->
+                <span class="p-2 bg-teal-50 text-teal-600 rounded-xl">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                    </svg>
+                </span>
+                <span class="font-extrabold text-lg text-slate-900 tracking-tight">OO초등학교</span>
+            </div>
+            <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+                <a href="#about" class="hover:text-teal-600 transition">설명회 안내</a>
+                <a href="#schedule" class="hover:text-teal-600 transition">세부 일정</a>
+                <a href="#topics" class="hover:text-teal-600 transition">주요 안내사항</a>
+                <a href="#register" class="px-4 py-2 bg-teal-600 text-white rounded-lg hover:bg-teal-700 transition shadow-sm shadow-teal-600/10">참석 신청</a>
+            </nav>
+            <a href="#register" class="md:hidden px-3 py-1.5 text-xs bg-teal-600 text-white rounded-lg font-medium hover:bg-teal-700 transition">
+                참석 신청
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-gradient-to-b from-teal-50/70 via-white to-slate-50 pt-8 pb-16 md:py-24">
+        <!-- Background decorative patterns -->
+        <div class="absolute inset-0 z-0 opacity-40">
+            <div class="absolute -top-12 -left-12 w-64 h-64 rounded-full bg-teal-300 blur-3xl"></div>
+            <div class="absolute top-1/2 right-10 w-80 h-80 rounded-full bg-emerald-200 blur-3xl"></div>
+        </div>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Left Content -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-teal-100 text-teal-800 animate-pulse">
+                        <span class="w-1.5 h-1.5 rounded-full bg-teal-600"></span>
+                        2026학년도 학부모 초청행사
+                    </span>
+                    <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 leading-tight">
+                        배움과 소통으로 깊어지는<br>
+                        <span class="text-gradient">OO초등학교 교육설명회</span>
+                    </h1>
+                    <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl mx-auto lg:mx-0">
+                        우리 아이들의 밝은 미래와 즐거운 학교 생활을 위해 학교와 가정이 한 걸음 더 가까워지는 소통의 자리를 마련하였습니다. 소중한 자녀의 성장을 위한 소통의 광장에 학부모님을 정중히 초대합니다.
+                    </p>
+                    
+                    <!-- Meta info badges -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4 max-w-lg mx-auto lg:mx-0">
+                        <div class="bg-white p-4 rounded-2xl border border-slate-100 shadow-sm flex items-center gap-3">
+                            <span class="p-2.5 bg-rose-50 text-rose-600 rounded-xl">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                                </svg>
+                            </span>
+                            <div class="text-left">
+                                <p class="text-xs text-slate-400">일시</p>
+                                <p class="text-sm font-bold text-slate-800">5월 30일 (토)</p>
+                            </div>
+                        </div>
+                        <div class="bg-white p-4 rounded-2xl border border-slate-100 shadow-sm flex items-center gap-3">
+                            <span class="p-2.5 bg-emerald-50 text-emerald-600 rounded-xl">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                </svg>
+                            </span>
+                            <div class="text-left">
+                                <p class="text-xs text-slate-400">시간</p>
+                                <p class="text-sm font-bold text-slate-800">오전 10시</p>
+                            </div>
+                        </div>
+                        <div class="bg-white p-4 rounded-2xl border border-slate-100 shadow-sm flex items-center gap-3">
+                            <span class="p-2.5 bg-blue-50 text-blue-600 rounded-xl">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                                </svg>
+                            </span>
+                            <div class="text-left">
+                                <p class="text-xs text-slate-400">장소</p>
+                                <p class="text-sm font-bold text-slate-800">본관 2층 강당</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start pt-2">
+                        <a href="#register" class="px-8 py-4 bg-teal-600 text-white rounded-xl font-bold hover:bg-teal-700 transition shadow-lg shadow-teal-600/20 text-center">
+                            간편 사전신청 하기
+                        </a>
+                        <a href="#schedule" class="px-8 py-4 bg-white text-slate-700 border border-slate-200 rounded-xl font-semibold hover:bg-slate-50 transition text-center">
+                            세부 일정보기
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Countdown & Graphic -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white p-6 sm:p-8 rounded-3xl border border-slate-100 shadow-xl shadow-slate-200/50 relative">
+                        <div class="absolute -top-3 -right-3 w-12 h-12 bg-amber-400 rounded-full flex items-center justify-center text-white font-bold shadow-md transform rotate-12">
+                            D-Day
+                        </div>
+                        <h3 class="text-center font-bold text-slate-500 uppercase tracking-widest text-xs mb-4">교육설명회 개최까지 남은 시간</h3>
+                        
+                        <!-- Live Timer Grid -->
+                        <div class="grid grid-cols-4 gap-3 text-center">
+                            <div class="bg-slate-50 p-3 rounded-2xl border border-slate-100">
+                                <span id="days" class="block text-2xl sm:text-3xl font-black text-teal-600">00</span>
+                                <span class="text-[10px] text-slate-400 font-bold uppercase">Days</span>
+                            </div>
+                            <div class="bg-slate-50 p-3 rounded-2xl border border-slate-100">
+                                <span id="hours" class="block text-2xl sm:text-3xl font-black text-teal-600">00</span>
+                                <span class="text-[10px] text-slate-400 font-bold uppercase">Hours</span>
+                            </div>
+                            <div class="bg-slate-50 p-3 rounded-2xl border border-slate-100">
+                                <span id="minutes" class="block text-2xl sm:text-3xl font-black text-teal-600">00</span>
+                                <span class="text-[10px] text-slate-400 font-bold uppercase">Mins</span>
+                            </div>
+                            <div class="bg-slate-50 p-3 rounded-2xl border border-slate-100">
+                                <span id="seconds" class="block text-2xl sm:text-3xl font-black text-teal-600">00</span>
+                                <span class="text-[10px] text-slate-400 font-bold uppercase">Secs</span>
+                            </div>
+                        </div>
+
+                        <!-- Mini Banner/Notice -->
+                        <div class="mt-6 p-4 rounded-2xl bg-amber-50/50 border border-amber-100 flex items-start gap-3">
+                            <span class="text-amber-500 mt-0.5">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                </svg>
+                            </span>
+                            <div class="text-xs text-amber-900 leading-relaxed">
+                                <span class="font-bold">안내해 드립니다:</span> 원활한 좌석과 자료 준비를 위해 학부모님들의 사전 신청을 필수적으로 받고 있습니다. (학생 1인당 1~2명 참석 권장)
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Purpose / Info Section -->
+    <section id="about" class="py-16 bg-white scroll-mt-16">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight">우리가 함께 만드는 행복한 교육</h2>
+                <div class="h-1.5 w-16 bg-teal-600 mx-auto mt-4 rounded-full"></div>
+                <p class="text-slate-500 mt-4">설명회를 개최하는 주된 목적과 가치입니다.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-slate-50 p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-md transition duration-300 group">
+                    <div class="w-12 h-12 bg-teal-500 text-white rounded-2xl flex items-center justify-center mb-6 shadow-md shadow-teal-500/10 group-hover:scale-105 transition-transform">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-3">가정-학교 파트너십 구축</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        학교 교육과정과 학년 운영 방침을 학부모와 면밀히 공유하여 신뢰를 높이고, 가정과 학교 간의 유기적이고 긴밀한 협력 기반을 구축합니다.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-slate-50 p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-md transition duration-300 group">
+                    <div class="w-12 h-12 bg-emerald-500 text-white rounded-2xl flex items-center justify-center mb-6 shadow-md shadow-emerald-500/10 group-hover:scale-105 transition-transform">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-3">성공적인 학교생활 지도</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        새 학년의 교우 관계, 생활 지도, 학습 연계 방법을 안내함으로써 학부모가 자녀의 건강하고 원만한 학교생활 적응을 적극 지원할 수 있도록 돕습니다.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-slate-50 p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-md transition duration-300 group">
+                    <div class="w-12 h-12 bg-teal-600 text-white rounded-2xl flex items-center justify-center mb-6 shadow-md shadow-teal-600/10 group-hover:scale-105 transition-transform">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-3">소중한 의견 경청 및 반영</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        일방적인 전달을 넘어, 질의응답 및 간담회를 통해 학부모님의 다양한 목소리를 세심하게 경청하고 실제 학급 및 학교 운영에 성실하게 반영합니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section (Timeline) -->
+    <section id="schedule" class="py-16 bg-slate-50 scroll-mt-16">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight">설명회 세부 일정 안내</h2>
+                <div class="h-1.5 w-16 bg-teal-600 mx-auto mt-4 rounded-full"></div>
+                <p class="text-slate-500 mt-4">2026년 5월 30일(토)에 진행되는 정규 일정입니다.</p>
+            </div>
+
+            <!-- Interactive Timeline Layout -->
+            <div class="max-w-3xl mx-auto relative border-l-2 border-teal-100 ml-4 md:ml-auto">
+                
+                <!-- Time Block 1 -->
+                <div class="mb-10 ml-8 relative group">
+                    <span class="absolute -left-12 top-1.5 bg-teal-100 text-teal-800 text-xs font-bold px-2.5 py-1 rounded-full group-hover:bg-teal-600 group-hover:text-white transition duration-300">
+                        09:40
+                    </span>
+                    <div class="absolute -left-[41px] top-2 bg-white border-4 border-teal-500 rounded-full w-5 h-5 z-10"></div>
+                    <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm group-hover:shadow-md transition">
+                        <div class="flex justify-between items-center flex-wrap gap-2">
+                            <h3 class="text-lg font-bold text-slate-900">접수 및 좌석 안내</h3>
+                            <span class="px-2.5 py-1 bg-slate-100 text-slate-600 rounded-lg text-xs font-semibold flex items-center gap-1">
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                강당 입구
+                            </span>
+                        </div>
+                        <p class="text-slate-500 text-sm mt-2">사전 신청을 확인하고 책자 및 안내 자료를 배부합니다. 원활한 진행을 위해 시간 엄수를 부탁드립니다.</p>
+                    </div>
+                </div>
+
+                <!-- Time Block 2 -->
+                <div class="mb-10 ml-8 relative group">
+                    <span class="absolute -left-12 top-1.5 bg-teal-100 text-teal-800 text-xs font-bold px-2.5 py-1 rounded-full group-hover:bg-teal-600 group-hover:text-white transition duration-300">
+                        10:00
+                    </span>
+                    <div class="absolute -left-[41px] top-2 bg-white border-4 border-teal-500 rounded-full w-5 h-5 z-10"></div>
+                    <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm group-hover:shadow-md transition">
+                        <div class="flex justify-between items-center flex-wrap gap-2">
+                            <h3 class="text-lg font-bold text-slate-900">학교장 인사 및 교육 방향 안내</h3>
+                            <span class="px-2.5 py-1 bg-slate-100 text-slate-600 rounded-lg text-xs font-semibold flex items-center gap-1">
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                본관 2층 강당
+                            </span>
+                        </div>
+                        <p class="text-slate-500 text-sm mt-2">OO초등학교 학교장의 따뜻한 환영사와 함께 2026학년도의 비전 및 핵심 교육 방향을 안내합니다.</p>
+                    </div>
+                </div>
+
+                <!-- Time Block 3 -->
+                <div class="mb-10 ml-8 relative group">
+                    <span class="absolute -left-12 top-1.5 bg-teal-100 text-teal-800 text-xs font-bold px-2.5 py-1 rounded-full group-hover:bg-teal-600 group-hover:text-white transition duration-300">
+                        10:20
+                    </span>
+                    <div class="absolute -left-[41px] top-2 bg-white border-4 border-teal-500 rounded-full w-5 h-5 z-10"></div>
+                    <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm group-hover:shadow-md transition">
+                        <div class="flex justify-between items-center flex-wrap gap-2">
+                            <h3 class="text-lg font-bold text-slate-900">교육과정·평가·생활지도 안내</h3>
+                            <span class="px-2.5 py-1 bg-slate-100 text-slate-600 rounded-lg text-xs font-semibold flex items-center gap-1">
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                본관 2층 강당
+                            </span>
+                        </div>
+                        <p class="text-slate-500 text-sm mt-2">학년 교육과정의 얼개, 학생 중심 평가 체계, 학교폭력 예방 교육 및 안전하고 건강한 생활지도 기준을 상세히 전달합니다.</p>
+                    </div>
+                </div>
+
+                <!-- Time Block 4 -->
+                <div class="ml-8 relative group">
+                    <span class="absolute -left-12 top-1.5 bg-teal-100 text-teal-800 text-xs font-bold px-2.5 py-1 rounded-full group-hover:bg-teal-600 group-hover:text-white transition duration-300">
+                        10:50
+                    </span>
+                    <div class="absolute -left-[41px] top-2 bg-white border-4 border-teal-500 rounded-full w-5 h-5 z-10"></div>
+                    <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm group-hover:shadow-md transition">
+                        <div class="flex justify-between items-center flex-wrap gap-2">
+                            <h3 class="text-lg font-bold text-slate-900">학년·학급별 분반 간담회</h3>
+                            <span class="px-2.5 py-1 bg-teal-50 text-teal-700 rounded-lg text-xs font-semibold flex items-center gap-1 border border-teal-100">
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                각 학년 교실
+                            </span>
+                        </div>
+                        <p class="text-slate-500 text-sm mt-2">담임 교사와의 만남의 장입니다. 학급 경영 철학을 듣고, 같은 반 학부모님들과 함께 양육 및 교육 관련 의견을 교환하는 따뜻한 시간을 가집니다.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Topics Section (Grid) -->
+    <section id="topics" class="py-16 bg-white scroll-mt-16">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight">주요 안내 내용 맛보기</h2>
+                <div class="h-1.5 w-16 bg-teal-600 mx-auto mt-4 rounded-full"></div>
+                <p class="text-slate-500 mt-4">교육설명회 당일 책자와 프레젠테이션으로 더 상세히 다뤄질 핵심 주제들입니다.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Card 1 -->
+                <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100 hover:border-teal-500/20 transition duration-300">
+                    <span class="inline-block p-3 bg-teal-100 text-teal-700 rounded-xl mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" /></svg>
+                    </span>
+                    <h3 class="font-bold text-slate-900 mb-2">학년 교육과정 & 학사일정</h3>
+                    <p class="text-xs text-slate-500 leading-relaxed">체험학습, 학기별 집중 행사, 방학 일정 등 학생 성장에 딱 맞춘 1년간의 즐거운 동행 로드맵을 알려드립니다.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100 hover:border-teal-500/20 transition duration-300">
+                    <span class="inline-block p-3 bg-teal-100 text-teal-700 rounded-xl mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                    </span>
+                    <h3 class="font-bold text-slate-900 mb-2">학생 평가 & 가정 연계</h3>
+                    <p class="text-xs text-slate-500 leading-relaxed">서술형 평가, 수행 평가 등 지식을 암기하기보다 생각을 넓히는 과정 중심 평가 체계와 효율적인 자택 복습 방법을 제안합니다.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100 hover:border-teal-500/20 transition duration-300">
+                    <span class="inline-block p-3 bg-teal-100 text-teal-700 rounded-xl mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" /></svg>
+                    </span>
+                    <h3 class="font-bold text-slate-900 mb-2">예방교육 및 안전·보건</h3>
+                    <p class="text-xs text-slate-500 leading-relaxed">모두가 안심하고 등교할 수 있도록 학교폭력 대처 매뉴얼, 교통안전, 감염병 예방 및 비상 대응 요령을 정립합니다.</p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100 hover:border-teal-500/20 transition duration-300">
+                    <span class="inline-block p-3 bg-teal-100 text-teal-700 rounded-xl mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" /></svg>
+                    </span>
+                    <h3 class="font-bold text-slate-900 mb-2">방과후학교 & 돌봄 안내</h3>
+                    <p class="text-xs text-slate-500 leading-relaxed">창의력과 기초 체력을 길러주는 다양한 방과후 강좌 목록과 안심하고 하교할 수 있는 안전한 돌봄 교실 신청 정보를 제공합니다.</p>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100 hover:border-teal-500/20 transition duration-300">
+                    <span class="inline-block p-3 bg-teal-100 text-teal-700 rounded-xl mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
+                    </span>
+                    <h3 class="font-bold text-slate-900 mb-2">디지털 및 AI 미래 수업</h3>
+                    <p class="text-slate-600 font-medium text-xs mb-2">2026학년도 신규 도입!</p>
+                    <p class="text-xs text-slate-500 leading-relaxed">디지털 교과서와 맞춤형 AI 보조 교사를 수업에 효율적으로 도입하여 낙오되는 아이 없는 맞춤형 미래 교육 모델을 직접 소개합니다.</p>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100 hover:border-teal-500/20 transition duration-300">
+                    <span class="inline-block p-3 bg-teal-100 text-teal-700 rounded-xl mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                    </span>
+                    <h3 class="font-bold text-slate-900 mb-2">교육복지 및 각종 교육비 지원</h3>
+                    <p class="text-xs text-slate-500 leading-relaxed">가정 환경에 구애받지 않고 평등한 기회를 제공받을 수 있는 방과후 자유수강권 및 교과서·교육비 지원 절차를 적극 안내합니다.</p>
+                </div>
+            </div>
+
+            <!-- Role Distribution Memo -->
+            <div class="mt-12 p-6 rounded-3xl bg-slate-50 border border-slate-100">
+                <h4 class="text-sm font-bold text-slate-900 mb-3 flex items-center gap-2">
+                    <span class="w-2.5 h-2.5 rounded-full bg-teal-500"></span>
+                    설명회 운영 준비팀 구성 현황
+                </h4>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 text-xs text-slate-600">
+                    <div>
+                        <span class="block text-slate-400">총괄 총지휘</span>
+                        <span class="font-semibold text-slate-800">교무부장</span>
+                    </div>
+                    <div>
+                        <span class="block text-slate-400">행사 기획 & 진행</span>
+                        <span class="font-semibold text-slate-800">연구부장</span>
+                    </div>
+                    <div>
+                        <span class="block text-slate-400">접수 & 내빈 안내</span>
+                        <span class="font-semibold text-slate-800">1~2학년 담임교사</span>
+                    </div>
+                    <div>
+                        <span class="block text-slate-400">강당 시설 & 멀티미디어</span>
+                        <span class="font-semibold text-slate-800">정보·시설 담당교사</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section id="register" class="py-16 bg-slate-50 border-t border-slate-100 scroll-mt-16">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6">
+            
+            <!-- Default Form View -->
+            <div id="form-container" class="bg-white p-6 sm:p-10 rounded-3xl border border-slate-200/60 shadow-xl">
+                <div class="text-center max-w-2xl mx-auto mb-8">
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">교육설명회 사전 참석 신청</h2>
+                    <p class="text-xs sm:text-sm text-slate-500 mt-2">
+                        성공적인 학부모 설명회를 개최하기 위해 참석을 희망하시는 학부모님의 사전 접수를 부탁드립니다.
+                    </p>
+                </div>
+
+                <form id="registration-form" class="space-y-6" onsubmit="handleFormSubmit(event)">
+                    <!-- Grid: Parent Name & Phone -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label for="parentName" class="block text-sm font-bold text-slate-700 mb-2">학부모 성명 <span class="text-rose-500">*</span></label>
+                            <input type="text" id="parentName" required placeholder="예) 홍길동" 
+                                   class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-teal-500 focus:bg-white transition">
+                        </div>
+                        <div>
+                            <label for="phone" class="block text-sm font-bold text-slate-700 mb-2">비상 연락처(휴대전화) <span class="text-rose-500">*</span></label>
+                            <input type="tel" id="phone" required placeholder="예) 010-1234-5678" oninput="formatPhoneNumber(this)"
+                                   class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-teal-500 focus:bg-white transition">
+                        </div>
+                    </div>
+
+                    <!-- Grid: Student Name & Grade/Class -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label for="studentName" class="block text-sm font-bold text-slate-700 mb-2">학생 성명 <span class="text-rose-500">*</span></label>
+                            <input type="text" id="studentName" required placeholder="예) 홍아이" 
+                                   class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-teal-500 focus:bg-white transition">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-slate-700 mb-2">학년 / 반 <span class="text-rose-500">*</span></label>
+                            <div class="grid grid-cols-2 gap-3">
+                                <select id="grade" required class="px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-teal-500 focus:bg-white transition">
+                                    <option value="" disabled selected>학년 선택</option>
+                                    <option value="1학년">1학년</option>
+                                    <option value="2학년">2학년</option>
+                                    <option value="3학년">3학년</option>
+                                    <option value="4학년">4학년</option>
+                                    <option value="5학년">5학년</option>
+                                    <option value="6학년">6학년</option>
+                                </select>
+                                <select id="classNo" required class="px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-teal-500 focus:bg-white transition">
+                                    <option value="" disabled selected>반 선택</option>
+                                    <option value="1반">1반</option>
+                                    <option value="2반">2반</option>
+                                    <option value="3반">3반</option>
+                                    <option value="4반">4반</option>
+                                    <option value="5반">5반</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Attending Headcount -->
+                    <div>
+                        <label class="block text-sm font-bold text-slate-700 mb-2">실제 총 참석 예정 인원 <span class="text-rose-500">*</span></label>
+                        <div class="flex gap-4">
+                            <label class="flex-1 border border-slate-200 bg-slate-50 p-4 rounded-xl flex items-center justify-center gap-2 cursor-pointer hover:bg-slate-100 transition">
+                                <input type="radio" name="attendees" value="1명" checked class="w-4 h-4 text-teal-600 focus:ring-teal-500">
+                                <span class="font-medium text-slate-700 text-sm">1명 참석</span>
+                            </label>
+                            <label class="flex-1 border border-slate-200 bg-slate-50 p-4 rounded-xl flex items-center justify-center gap-2 cursor-pointer hover:bg-slate-100 transition">
+                                <input type="radio" name="attendees" value="2명" class="w-4 h-4 text-teal-600 focus:ring-teal-500">
+                                <span class="font-medium text-slate-700 text-sm">2명 참석</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Suggestions / Q&A -->
+                    <div>
+                        <label for="suggestions" class="block text-sm font-bold text-slate-700 mb-2">학교에 바라는 사전 질문 또는 건의사항 (선택)</label>
+                        <textarea id="suggestions" rows="4" placeholder="설명회 질의응답 시간 및 학급 간담회 시 다루었으면 하는 의제가 있다면 자유롭게 적어주세요."
+                                  class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-teal-500 focus:bg-white transition text-sm"></textarea>
+                    </div>
+
+                    <!-- Personal Information Agreement Checkbox -->
+                    <div class="p-4 bg-slate-50 rounded-2xl border border-slate-100 flex items-start gap-3">
+                        <input id="agree" type="checkbox" required class="w-4 h-4 text-teal-600 focus:ring-teal-500 mt-1 cursor-pointer">
+                        <label for="agree" class="text-xs text-slate-500 leading-relaxed cursor-pointer select-none">
+                            <strong>개인정보 수집 및 동의 (필수)</strong><br>
+                            수집 목적: 설명회 참여 인원 파악, 비상 연락 및 접수증 발송<br>
+                            수집 항목: 신청자 성명, 연락처, 자녀의 성명 및 학년/반<br>
+                            보유 기간: 행사 종료 후 일주일 이내 즉시 파기 처리됩니다.
+                        </label>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" class="w-full py-4 gradient-bg text-white font-bold rounded-2xl hover:brightness-110 active:scale-[0.99] transition shadow-lg shadow-teal-700/20 text-center">
+                        사전 신청 등록하기
+                    </button>
+                </form>
+            </div>
+
+            <!-- Success Receipt View (Hidden by default, displayed after submit via JS) -->
+            <div id="receipt-container" class="hidden space-y-6">
+                <div class="bg-teal-50 text-teal-800 p-6 rounded-3xl border border-teal-200 text-center space-y-2">
+                    <span class="inline-flex p-3 bg-teal-100 text-teal-700 rounded-full">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </span>
+                    <h3 class="text-xl sm:text-2xl font-black">학부모 교육설명회 신청 완료!</h3>
+                    <p class="text-sm max-w-md mx-auto text-teal-700">성공적으로 참석 명부에 등록되었습니다. 아래의 모바일 입장 티켓을 설명회 당일 접수처에 제시해 주세요.</p>
+                </div>
+
+                <!-- High-fidelity Ticket Layout -->
+                <div class="bg-white rounded-3xl border border-slate-200 shadow-2xl overflow-hidden max-w-md mx-auto">
+                    <!-- Ticket Header -->
+                    <div class="gradient-bg p-6 text-white text-center space-y-1 relative">
+                        <p class="text-[10px] tracking-widest font-extrabold uppercase opacity-85">MOBILE ADMISSION TICKET</p>
+                        <h4 class="text-xl font-bold">2026학년도 OO초 교육설명회</h4>
+                        <p class="text-xs opacity-75">우리아이 첫발걸음, 가정과 학교의 따뜻한 소통</p>
+                    </div>
+
+                    <!-- Ticket Core Info -->
+                    <div class="p-6 space-y-4">
+                        <div class="grid grid-cols-2 gap-4 text-xs border-b border-slate-100 pb-4">
+                            <div>
+                                <span class="text-slate-400 block mb-1">일시</span>
+                                <span class="font-bold text-slate-800">2026. 05. 30 (토) 10:00</span>
+                            </div>
+                            <div>
+                                <span class="text-slate-400 block mb-1">장소</span>
+                                <span class="font-bold text-slate-800">본관 2층 강당</span>
+                            </div>
+                        </div>
+
+                        <!-- Ticket Holder Detail Grid -->
+                        <div class="space-y-3 py-2">
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-slate-400">학부모 성함</span>
+                                <span id="r-parent" class="font-bold text-slate-800">-</span>
+                            </div>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-slate-400">연락처</span>
+                                <span id="r-phone" class="font-bold text-slate-800">-</span>
+                            </div>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-slate-400">학생 정보</span>
+                                <span id="r-student" class="font-bold text-slate-800">-</span>
+                            </div>
+                            <div class="flex justify-between items-center text-sm">
+                                <span class="text-slate-400">참석 총 인원</span>
+                                <span id="r-count" class="font-bold text-slate-800">-</span>
+                            </div>
+                        </div>
+
+                        <!-- Dummy Barcode / QR Code visual wrapper -->
+                        <div class="bg-slate-50 p-4 rounded-2xl flex flex-col items-center justify-center border border-slate-100 ticket-clip-left ticket-clip-right">
+                            <div class="w-full h-12 flex items-center justify-center gap-1 overflow-hidden opacity-85">
+                                <span class="w-1 bg-slate-900 h-full"></span><span class="w-1.5 bg-slate-900 h-full"></span><span class="w-0.5 bg-slate-900 h-full"></span><span class="w-1 bg-slate-900 h-full"></span><span class="w-2.5 bg-slate-900 h-full"></span><span class="w-0.5 bg-slate-900 h-full"></span><span class="w-1.5 bg-slate-900 h-full"></span><span class="w-1 bg-slate-900 h-full"></span><span class="w-2 bg-slate-900 h-full"></span><span class="w-0.5 bg-slate-900 h-full"></span><span class="w-1.5 bg-slate-900 h-full"></span><span class="w-1 bg-slate-900 h-full"></span><span class="w-1 bg-slate-900 h-full"></span><span class="w-2.5 bg-slate-900 h-full"></span><span class="w-1 bg-slate-900 h-full"></span><span class="w-0.5 bg-slate-900 h-full"></span><span class="w-1.5 bg-slate-900 h-full"></span><span class="w-1 bg-slate-900 h-full"></span>
+                            </div>
+                            <span class="text-[10px] text-slate-400 tracking-wider font-mono mt-2" id="ticket-number">NO. 2026-0530-001</span>
+                        </div>
+                    </div>
+
+                    <!-- Print / Return Buttons -->
+                    <div class="p-4 bg-slate-50 border-t border-slate-100 flex gap-2">
+                        <button onclick="window.print()" class="flex-1 py-3 bg-white border border-slate-200 text-slate-700 font-semibold rounded-xl hover:bg-slate-100 transition text-sm flex items-center justify-center gap-2">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" /></svg>
+                            티켓 출력 / 저장
+                        </button>
+                        <button onclick="resetForm()" class="flex-1 py-3 bg-teal-600 text-white font-bold rounded-xl hover:bg-teal-700 transition text-sm flex items-center justify-center gap-1">
+                            신청 수정하기
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FAQ section -->
+    <section class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">자주 묻는 질문 (FAQ)</h2>
+                <div class="h-1.5 w-16 bg-teal-600 mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="space-y-4">
+                <!-- Q1 -->
+                <div class="border border-slate-200 rounded-2xl overflow-hidden transition duration-300">
+                    <button onclick="toggleAccordion('faq1')" class="w-full p-5 text-left bg-slate-50 hover:bg-slate-100/70 transition flex justify-between items-center gap-4">
+                        <span class="font-bold text-slate-800 text-sm sm:text-base">Q. 부모님 두 분 모두 참석해도 되나요?</span>
+                        <span class="text-slate-400" id="icon-faq1">
+                            <svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+                        </span>
+                    </button>
+                    <div id="faq1" class="hidden p-5 border-t border-slate-100 bg-white text-sm text-slate-600 leading-relaxed">
+                        네, 부모님 모두 동반 참석하셔도 괜찮습니다. 신청 폼 하단의 <strong>'실제 총 참석 예정 인원'</strong>에 2명으로 선택하셔서 접수해 주시면 좌석 배정 및 인쇄물 배부에 큰 도움이 되겠습니다.
+                    </div>
+                </div>
+
+                <!-- Q2 -->
+                <div class="border border-slate-200 rounded-2xl overflow-hidden transition duration-300">
+                    <button onclick="toggleAccordion('faq2')" class="w-full p-5 text-left bg-slate-50 hover:bg-slate-100/70 transition flex justify-between items-center gap-4">
+                        <span class="font-bold text-slate-800 text-sm sm:text-base">Q. 자녀 동반이 가능한가요? 아이가 쉴 곳이 있나요?</span>
+                        <span class="text-slate-400" id="icon-faq2">
+                            <svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+                        </span>
+                    </button>
+                    <div id="faq2" class="hidden p-5 border-t border-slate-100 bg-white text-sm text-slate-600 leading-relaxed">
+                        학부모 교육설명회는 원활한 강연 진행을 위하여 자녀 미동반 참석을 적극 권장하고 있습니다. 부득이하게 동반할 경우, 별도의 돌봄 서비스는 제공되지 않으므로 아동의 강당 출입 및 안전 지도에 세심한 배려를 부탁드립니다.
+                    </div>
+                </div>
+
+                <!-- Q3 -->
+                <div class="border border-slate-200 rounded-2xl overflow-hidden transition duration-300">
+                    <button onclick="toggleAccordion('faq3')" class="w-full p-5 text-left bg-slate-50 hover:bg-slate-100/70 transition flex justify-between items-center gap-4">
+                        <span class="font-bold text-slate-800 text-sm sm:text-base">Q. 당일 주차가 가능한가요?</span>
+                        <span class="text-slate-400" id="icon-faq3">
+                            <svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+                        </span>
+                    </button>
+                    <div id="faq3" class="hidden p-5 border-t border-slate-100 bg-white text-sm text-slate-600 leading-relaxed">
+                        교내 운동장을 임시 주차장으로 개방할 예정입니다. 다만 행사 당일은 많은 학부모님이 동시 입장하여 차량 혼잡이 매우 극심할 것으로 예상되오니, 가급적 대중교통이나 도보를 이용해 방문해 주시면 대단히 감사하겠습니다.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center sm:text-left">
+            <div class="flex flex-col sm:flex-row justify-between items-center gap-6 border-b border-slate-800 pb-8 mb-8">
+                <div>
+                    <h3 class="text-white font-extrabold text-lg tracking-tight mb-1">OO초등학교</h3>
+                    <p class="text-xs">주소: 서울특별시 OO구 OO로 123 | 대표전화: 02-1234-5678</p>
+                </div>
+                <div class="flex gap-4 text-xs font-semibold">
+                    <a href="#about" class="hover:text-white transition">설명회 소개</a>
+                    <a href="#schedule" class="hover:text-white transition">전체 일정</a>
+                    <a href="#register" class="hover:text-white transition">참석 안내</a>
+                </div>
+            </div>
+            <div class="flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+                <p>&copy; 2026 OO초등학교. All rights reserved.</p>
+                <p class="max-w-md text-center sm:text-right leading-relaxed">
+                    본 웹페이지는 바이브코딩 연수 실습용 예시 자료이며, 실제 OO초등학교의 공식 계획 및 등록 시스템과는 무관한 샘플 템플릿입니다.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Features -->
+    <script>
+        // Countdown Timer to 2026-05-30 10:00:00 KST
+        const targetDate = new Date("May 30, 2026 10:00:00").getTime();
+
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const difference = targetDate - now;
+
+            if (difference < 0) {
+                document.getElementById("days").innerText = "00";
+                document.getElementById("hours").innerText = "00";
+                document.getElementById("minutes").innerText = "00";
+                document.getElementById("seconds").innerText = "00";
+                return;
+            }
+
+            const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((difference % (1000 * 60)) / 1000);
+
+            document.getElementById("days").innerText = days.toString().padStart(2, '0');
+            document.getElementById("hours").innerText = hours.toString().padStart(2, '0');
+            document.getElementById("minutes").innerText = minutes.toString().padStart(2, '0');
+            document.getElementById("seconds").innerText = seconds.toString().padStart(2, '0');
+        }
+
+        // Live updates
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+
+        // Phone format helper (Auto hyphenating)
+        function formatPhoneNumber(input) {
+            let value = input.value.replace(/\D/g, "");
+            if (value.length < 4) {
+                input.value = value;
+            } else if (value.length < 7) {
+                input.value = value.substr(0, 3) + "-" + value.substr(3);
+            } else if (value.length < 11) {
+                input.value = value.substr(0, 3) + "-" + value.substr(3, 3) + "-" + value.substr(6);
+            } else {
+                input.value = value.substr(0, 3) + "-" + value.substr(3, 4) + "-" + value.substr(7, 4);
+            }
+        }
+
+        // Accordion helper
+        function toggleAccordion(id) {
+            const el = document.getElementById(id);
+            const icon = document.getElementById("icon-" + id);
+            
+            if (el.classList.contains("hidden")) {
+                el.classList.remove("hidden");
+                icon.querySelector("svg").classList.add("rotate-180");
+            } else {
+                el.classList.add("hidden");
+                icon.querySelector("svg").classList.remove("rotate-180");
+            }
+        }
+
+        // Form Submit handler
+        function handleFormSubmit(event) {
+            event.preventDefault();
+
+            // Collect variables
+            const parentName = document.getElementById("parentName").value;
+            const phone = document.getElementById("phone").value;
+            const studentName = document.getElementById("studentName").value;
+            const grade = document.getElementById("grade").value;
+            const classNo = document.getElementById("classNo").value;
+            const attendees = document.querySelector('input[name="attendees"]:checked').value;
+
+            // Generate Random Receipt Number
+            const randomSerial = Math.floor(1000 + Math.random() * 9000);
+            document.getElementById("ticket-number").innerText = `NO. 2026-0530-${randomSerial}`;
+
+            // Populate Receipt Card
+            document.getElementById("r-parent").innerText = parentName;
+            document.getElementById("r-phone").innerText = phone;
+            document.getElementById("r-student").innerText = `${grade} ${classNo} - ${studentName} 학생`;
+            document.getElementById("r-count").innerText = attendees;
+
+            // Swap view with a smooth look
+            document.getElementById("form-container").classList.add("hidden");
+            const receipt = document.getElementById("receipt-container");
+            receipt.classList.remove("hidden");
+
+            // Scroll to the receipt
+            receipt.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Reset & Re-edit form
+        function resetForm() {
+            document.getElementById("form-container").classList.remove("hidden");
+            document.getElementById("receipt-container").classList.add("hidden");
+            document.getElementById("registration-form").scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
